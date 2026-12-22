@@ -1,0 +1,19 @@
+name: DeathBan5
+version: '1.0.0'
+main: dev.deathban5.DeathBan5
+api-version: '26.2'
+description: Banea permanentemente a los jugadores al llegar a 5 muertes.
+
+commands:
+  resetmuertes:
+    description: Reinicia las muertes de un jugador y le quita el baneo.
+    usage: "/resetmuertes <jugador>"
+    permission: deathban.admin
+
+permissions:
+  deathban.admin:
+    description: Permite usar /resetmuertes.
+    default: op
+  deathban.bypass:
+    description: El jugador no acumula muertes ni puede ser baneado por DeathBan5.
+    default: false
